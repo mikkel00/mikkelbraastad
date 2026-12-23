@@ -1,4 +1,4 @@
-# mikkelbraastad (arkiv)
+# mikkel-2022 (arkiv)
 
 Den første nettsiden min, fra 2022. Den er ikke publisert lenger. Dagens side ligger i `mikkel00.github.io`.
 
